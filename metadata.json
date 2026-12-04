@@ -1,0 +1,6 @@
+{
+  "name": "Elanor Diraya — Sistem Customer Journey & Operasional Tim",
+  "description": "Platform terpadu untuk memantau perjalanan konsumen, pengelolaan RAB & penawaran, koordinasi tim, serta analisa konversi proyek Design & Build konstruksi dan interior Elanor Diraya.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
